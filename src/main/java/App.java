@@ -8,7 +8,7 @@ public class App {
             new InetSocketAddress(8080), 0);
 
         server.createContext("/", exchange -> {
-            String response = "Hello World!";
+            String response = "Hello World! this is java application";
             exchange.sendResponseHeaders(200, response.getBytes().length);
             exchange.getResponseBody().write(response.getBytes());
             exchange.close();
